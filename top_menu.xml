@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_sms"
+        android:title="Wyślij SMS-a z koordynatami"/>
+
+    <item
+        android:id="@+id/menu_save"
+        android:title="Zapisz mapę"/>
+
+    <item
+        android:id="@+id/menu_share"
+        android:title="Udostępnij wyniki"/>
+
+</menu>
